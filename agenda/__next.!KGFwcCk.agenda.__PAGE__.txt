@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+3:"/daily-pilot-app/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/daily-pilot-app/_next/static/chunks/2fwt15ng7lxuo.js"
+5:I[39756,["$3","$4"],"default"]
+6:"/daily-pilot-app/_next/static/chunks/0suvdhwy3nhc7.js"
+7:"/daily-pilot-app/_next/static/chunks/02lv6dcvr690z.js"
+8:"/daily-pilot-app/_next/static/chunks/34_mzfelo7xv6.js"
+9:I[8821,["$3","$4","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4"],"default"]
+b:"/daily-pilot-app/_next/static/chunks/2-ue40fbvxqhl.js"
+c:I[22016,["$3","$4","$b"],""]
+d:I[46696,["$3","$4"],"Toaster"]
+11:"/daily-pilot-app/_next/static/chunks/1bdgb2c176u28.js"
+12:I[97050,["$3","$4","$11","$7","$8"],"Start"]
+18:"/daily-pilot-app/_next/static/chunks/1xgz_4x44k72p.js"
+19:I[68067,["$3","$4","$11","$7","$8","$18"],"AgendaPage"]
+1a:I[97367,["$3","$4"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[97367,["$3","$4"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$3","$4"],"$20"]
+22:I[27201,["$3","$4"],"IconMark"]
+:HL["/daily-pilot-app/_next/static/chunks/2zphyrc6tymti.css","style"]
+2:"Daily Pilot a besoin de JavaScript pour fonctionner."
+f:X
+16:X
+16:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L19",null,{}],[["$","script","script-0",{"src":"/daily-pilot-app/_next/static/chunks/1xgz_4x44k72p.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$f"}}]]
+14:[["children",{"s":"agenda","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@15","v":"$16","s":"$f"},"c":"$Q17"}]]
+10:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/daily-pilot-app/_next/static/chunks/1bdgb2c176u28.js","async":true}],["$","script","script-1",{"src":"/daily-pilot-app/_next/static/chunks/02lv6dcvr690z.js","async":true}],["$","script","script-2",{"src":"/daily-pilot-app/_next/static/chunks/34_mzfelo7xv6.js","async":true}]],["$","$L12",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-[80dvh] max-w-md flex-col justify-center gap-6 px-6 py-12","children":[["$","svg",null,{"viewBox":"0 0 64 64","className":"size-20 rounded-[1.25rem]","aria-hidden":"true","children":[["$","rect",null,{"width":"64","height":"64","fill":"#4a97dc"}],["$","circle",null,{"cx":"32","cy":"38","r":"11","fill":"#ffc64f"}],["$","rect",null,{"y":"38","width":"64","height":"26","fill":"#12263f"}],["$","path",null,{"d":"M8 38h13v6M56 38H43v6","fill":"none","stroke":"#fff","strokeWidth":"4","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","h1",null,{"className":"text-4xl font-bold tracking-tight text-balance","children":"Page introuvable"}],[["$","p",null,{"className":"text-lg text-pretty text-muted","children":"Cette adresse ne mène à rien dans Daily Pilot."}],["$","$Lc",null,{"href":"/","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 font-medium transition-opacity active:opacity-70 disabled:opacity-50 bg-action text-action-ink self-start","children":"Revenir à l'accueil"}]]]}],[]]}]}]]}],"p":"$@13","v":null,"s":"$f"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/daily-pilot-app/_next/static/chunks/2zphyrc6tymti.css","precedence":"next"}],["$","script","script-0",{"src":"/daily-pilot-app/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/daily-pilot-app/_next/static/chunks/2fwt15ng7lxuo.js","async":true}]],["$","html",null,{"lang":"fr","children":["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","noscript",null,{"children":"Daily Pilot a besoin de JavaScript pour fonctionner."}],["$","$L5",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/daily-pilot-app/_next/static/chunks/0suvdhwy3nhc7.js","async":true}],["$","script","script-1",{"src":"/daily-pilot-app/_next/static/chunks/02lv6dcvr690z.js","async":true}],["$","script","script-2",{"src":"/daily-pilot-app/_next/static/chunks/34_mzfelo7xv6.js","async":true}]],"template":["$","$La",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-[80dvh] max-w-md flex-col justify-center gap-6 px-6 py-12","children":[["$","svg",null,{"viewBox":"0 0 64 64","className":"size-20 rounded-[1.25rem]","aria-hidden":"true","children":[["$","rect",null,{"width":"64","height":"64","fill":"#4a97dc"}],["$","circle",null,{"cx":"32","cy":"38","r":"11","fill":"#ffc64f"}],["$","rect",null,{"y":"38","width":"64","height":"26","fill":"#12263f"}],["$","path",null,{"d":"M8 38h13v6M56 38H43v6","fill":"none","stroke":"#fff","strokeWidth":"4","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","h1",null,{"className":"text-4xl font-bold tracking-tight text-balance","children":"Page introuvable"}],[["$","p",null,{"className":"text-lg text-pretty text-muted","children":"Cette adresse ne mène à rien dans Daily Pilot."}],["$","$Lc",null,{"href":"/","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 font-medium transition-opacity active:opacity-70 disabled:opacity-50 bg-action text-action-ink self-start","children":"Revenir à l'accueil"}]]]}],[]]}],["$","$Ld",null,{"position":"top-center","mobileOffset":{"top":"max(1rem, env(safe-area-inset-top))"},"toastOptions":{"duration":6000}}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5f8fc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1b2c","media":"(prefers-color-scheme: dark)"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agenda | Daily Pilot"}],["$","meta","1",{"name":"description","content":"Application personnelle d'organisation et de productivité."}],["$","link","2",{"rel":"manifest","href":"/daily-pilot-app/manifest.webmanifest"}],["$","meta","3",{"name":"referrer","content":"no-referrer"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Daily Pilot"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","9",{"rel":"icon","href":"/daily-pilot-app/icon.svg?icon.1cxauvk-oq7_9.svg","sizes":"any","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/daily-pilot-app/apple-icon.png?apple-icon.2v0l6f8-_8lgi.png","sizes":"180x180","type":"image/png"}],["$","$L22","11",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$f"}},"u":"$@24","b":"daily-pilot"}
+1c:null
+f:300
+24:true
+f:C
+15:"$undefined"
+13:"$undefined"
+e:"$undefined"
+23:"$undefined"
+1d:"$undefined"

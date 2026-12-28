@@ -1,0 +1,4 @@
+:HL["/daily-pilot-app/_next/static/chunks/2zphyrc6tymti.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
+0:{"b":"daily-pilot","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
